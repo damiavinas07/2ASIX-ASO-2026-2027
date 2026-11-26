@@ -173,26 +173,28 @@ Ha de mostrar, com a mínim:
     
 
 ```text
-MusicCloud
+ou-Music cloud
 │
-├── ou=Usuaris
-│   ├── ou=Administració
-│   ├── ou=IT
-│   └── ou=AltresDepartaments
+├── ou-usuaris
+│   ├── ou-intern
+│   ├── ou-Direcció
+│   ├── ou-Administració
+│   ├── ou-Suport tècnic
+│   ├── ou-Producció musical
+│   ├── ou-Informàtica
+│   └── ou-Externs
 │
-├── ou=Grups
-│   ├── cn=Administracio
-│   ├── cn=CampanyaEstiu
-│   └── cn=Administradors
+├── ou-Grups
+│   ├── ou-Direcció
+│   ├── ou-Administració
+│   ├── ou-Suport tècnic
+│   ├── ou-Producció musical
+│   ├── ou-Informàtica
+│   └── ou-Externs
 │
-├── ou=Equips
-│   └── (ordinadors clients)
-│
-├── ou=Servidors
-│   └── (servidors)
-│
-└── ou=Serveis
-    └── (comptes d'aplicacions i serveis
+└── ou-equips
+    ├── ou-servidor
+    └── ou-client
 ```
 
 ---
