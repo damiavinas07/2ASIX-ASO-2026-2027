@@ -1,0 +1,3 @@
+name;path
+musicloud; dc=musiccloud,dc=local
+usuaris; ou=musicloud,dc=musiccloud,dc=local
