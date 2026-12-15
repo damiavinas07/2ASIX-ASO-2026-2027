@@ -1,4 +1,4 @@
 name;path
-musicloud; dc=musiccloud,dc=local
-musicloud; dc=musiccloud,dc=local
-usuaris; ou=musicloud,dc=musiccloud,dc=local
+musicloud; dc=damia,dc=local
+musicloud; dc=damia,dc=local
+usuaris; ou=musicloud,dc=damia,dc=local
