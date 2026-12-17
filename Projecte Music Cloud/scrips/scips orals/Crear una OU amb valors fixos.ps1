@@ -24,9 +24,9 @@
 #Fase 2
 $Dades = Import-Csv "fitxer dades ou.csv"
 foreach ($ou in $Dades) {
-    $Nom = $ou.Name
+    $nom = $ou.nom
     $Path = $ou.Path
-    New-ADOrganizationalUnit -Name $Nom -Path $Path
+    New-ADOrganizationalUnit -Name $nom -Path $Path
 }
 
 
