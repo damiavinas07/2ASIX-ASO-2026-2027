@@ -29,3 +29,4 @@ foreach ($ou in $Dades) {
     New-ADOrganizationalUnit -Name $Nom -Path $Path
 }
 
+
