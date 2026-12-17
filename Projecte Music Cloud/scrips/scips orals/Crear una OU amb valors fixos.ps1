@@ -22,7 +22,7 @@
 #   6.4 Si esta malament la ruta del fitxer de lo que ha fet = cancela
 
 #Fase 2
-$Dades = Import-Csv "fitxer dades ou.csv"
+$Dades = Import-Csv "fitxer dades ou.csv" -Delimiter ";"
 foreach ($ou in $Dades) {
     $nom = $ou.nom
     $Path = $ou.Path
