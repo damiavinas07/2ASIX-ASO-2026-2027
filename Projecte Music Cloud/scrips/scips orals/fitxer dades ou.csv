@@ -1,3 +1,3 @@
-name;path
+nom;path
 musicloud; dc=damia,dc=local
 usuaris; ou=musicloud,dc=damia,dc=local
